@@ -1,18 +1,18 @@
-# 双脑星图 2.2.0 · Twin Brain Graph
+# 双脑星图 2.3.0 · Twin Brain Graph
 
 在 Obsidian 桌面版中将笔记和内部链接排列成两片可旋转的立体星域。本插件在本地运行，不读取笔记正文，不上传笔记，不替换原生关系图谱。
 
-**[下载 2.2.0 安装包 · Download ZIP](https://github.com/dnvgognui69/danaojiyi/raw/refs/heads/main/twin-brain-graph-2.2.0.zip)** · [版本记录 · Releases](https://github.com/dnvgognui69/danaojiyi/releases) · Obsidian Desktop 1.8.0+
+**[下载 2.3.0 安装包 · Download ZIP](https://github.com/dnvgognui69/danaojiyi/raw/refs/heads/main/twin-brain-graph-2.3.0.zip)** · [版本记录 · Releases](https://github.com/dnvgognui69/danaojiyi/releases) · Obsidian Desktop 1.8.0+
 
-![双脑星图 2.2.0：3D 星空与自动共鸣](./preview.png)
+![双脑星图 2.3.0：可调自转速度的 3D 星空与自动共鸣](./preview.png)
 
-*上图由 1,280 篇虚构笔记生成。安装后会使用你自己的笔记和链接，不需要导入演示数据。*
+*上图使用 1,280 篇虚构笔记演示 0.75× 自转。安装后会使用你自己的笔记和链接，不需要导入演示数据。*
 
-**本次更新**：左右脑在立体星空中旋转，星星独立呼吸和闪烁。默认每 6 秒从两侧轮流发起共鸣，也可以先选中一颗星，让脉冲从这篇笔记出发。
+**本次更新**：3D 视图新增八档自转速度。点击底部「自转」右侧的倍速即可切换。默认 1× 沿用原速，调速不改变星光和共鸣节奏，各库单独记忆。
 
 ## 安装或升级
 
-请下载并解压 `twin-brain-graph-2.2.0.zip`（不是 Source code 或 2.0.0 旧包），把其中的 `twin-brain-graph` 文件夹放在目标库的 `.obsidian/plugins/` 里面。路径应为：
+请下载并解压 `twin-brain-graph-2.3.0.zip`（不是 Source code 或旧版本 ZIP），把其中的 `twin-brain-graph` 文件夹放在目标库的 `.obsidian/plugins/` 里面。路径应为：
 
 - `.obsidian/plugins/twin-brain-graph/main.js`
 - `.obsidian/plugins/twin-brain-graph/manifest.json`
@@ -30,6 +30,9 @@
 
 ## 3D 模式
 
+- **自转速度**：点击底部「自转」右侧的倍速，可选 0.25×、0.5×、0.75×、1×、1.25×、1.5×、2× 和 3×。1× 沿用原速，约 58 秒一圈；0.5× 约两分钟，2× 约半分钟。将鼠标停在倍速上可查看估计用时。
+- 修改倍速不改变拖动、星光或共鸣。暂停或关闭自转时也可预设速度，不会自动开始播放。下次打开时保留选择。
+
 - **拖动**左右旋转、上下俯仰，**滚轮**缩放，**Shift + 拖动**平移。松开后约 2 秒自动续转。
 - 点击底部「自转」或按 **A**，可以固定角度，星光和脉冲继续流动。按**空格**暂停或恢复全部动画。启用系统减弱动态效果时，默认暂停，可手动播放。
 - 悬停查看标题；单击锁定节点并暂时停转；双击打开笔记；点击空白解锁。双击空白或按 **Esc** 复位。
@@ -42,6 +45,8 @@
 
 ## English
 
-[Download 2.2.0](https://github.com/dnvgognui69/danaojiyi/raw/refs/heads/main/twin-brain-graph-2.2.0.zip). The preview above uses synthetic notes. Extract the ZIP into your vault's `.obsidian/plugins/` folder and enable Twin Brain Graph in Obsidian Desktop (1.8.0+). The interface is in Chinese. Drag to rotate, Shift + drag to pan, scroll to zoom. Click a star to focus and double-click to open the note. Click the canvas first, then press A to toggle rotation, Space to pause, R to pulse, H for immersive mode or Esc to reset. Works offline without a build step.
+[Download 2.3.0](https://github.com/dnvgognui69/danaojiyi/raw/refs/heads/main/twin-brain-graph-2.3.0.zip). The preview uses synthetic notes. Extract the ZIP into your vault's `.obsidian/plugins/` folder and enable Twin Brain Graph in Obsidian Desktop (1.8.0+). The interface is in Chinese. Drag to rotate, Shift + drag to pan, scroll to zoom. Click a star to focus and double-click to open the note. Click the canvas first, then press A to toggle rotation, Space to pause, R to pulse, H for immersive mode or Esc to reset. Works offline without a build step.
+
+In 3D, choose a speed next to 自转 (0.25× to 3×). The default is 1×. This selection persists across sessions and does not affect manual dragging, star animation or resonance.
 
 Press B to toggle automatic resonance. Pick 4, 6, 8 or 12 seconds in the bottom toolbar. R emits a single pulse and restarts the countdown.
