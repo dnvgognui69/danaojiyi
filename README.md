@@ -2,7 +2,7 @@
 
 在 Obsidian 桌面版中将笔记和内部链接排列成两片可旋转的立体星域。本插件在本地运行，不读取笔记正文，不上传笔记，不替换原生关系图谱。
 
-**[下载 2.2.0 安装包 · Download ZIP](https://github.com/dnvgognui69/twin-brain-graph/raw/refs/heads/main/twin-brain-graph-2.2.0.zip)** · [版本记录 · Releases](https://github.com/dnvgognui69/twin-brain-graph/releases) · Obsidian Desktop 1.8.0+
+**[下载 2.2.0 安装包 · Download ZIP](https://github.com/dnvgognui69/danaojiyi/raw/refs/heads/main/twin-brain-graph-2.2.0.zip)** · [版本记录 · Releases](https://github.com/dnvgognui69/danaojiyi/releases) · Obsidian Desktop 1.8.0+
 
 ![双脑星图 2.2.0：3D 星空与自动共鸣](./preview.png)
 
@@ -42,6 +42,6 @@
 
 ## English
 
-[Download 2.2.0](https://github.com/dnvgognui69/twin-brain-graph/raw/refs/heads/main/twin-brain-graph-2.2.0.zip). The preview above uses synthetic notes. Extract the ZIP into your vault's `.obsidian/plugins/` folder and enable Twin Brain Graph in Obsidian Desktop (1.8.0+). The interface is in Chinese. Drag to rotate, Shift + drag to pan, scroll to zoom. Click a star to focus and double-click to open the note. Click the canvas first, then press A to toggle rotation, Space to pause, R to pulse, H for immersive mode or Esc to reset. Works offline without a build step.
+[Download 2.2.0](https://github.com/dnvgognui69/danaojiyi/raw/refs/heads/main/twin-brain-graph-2.2.0.zip). The preview above uses synthetic notes. Extract the ZIP into your vault's `.obsidian/plugins/` folder and enable Twin Brain Graph in Obsidian Desktop (1.8.0+). The interface is in Chinese. Drag to rotate, Shift + drag to pan, scroll to zoom. Click a star to focus and double-click to open the note. Click the canvas first, then press A to toggle rotation, Space to pause, R to pulse, H for immersive mode or Esc to reset. Works offline without a build step.
 
 Press B to toggle automatic resonance. Pick 4, 6, 8 or 12 seconds in the bottom toolbar. R emits a single pulse and restarts the countdown.
