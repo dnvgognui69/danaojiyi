@@ -4,6 +4,10 @@
 
 **[下载 2.3.0 安装包 · Download ZIP](https://github.com/dnvgognui69/danaojiyi/raw/refs/heads/main/twin-brain-graph-2.3.0.zip)** · [版本记录 · Releases](https://github.com/dnvgognui69/danaojiyi/releases) · Obsidian Desktop 1.8.0+
 
+[![双脑星图概念短片：两片星域在旋转中交汇 · Twin Brain Graph concept trailer](./twin-brain-graph.webp)](https://github.com/dnvgognui69/danaojiyi/raw/refs/heads/main/twin-brain-graph.mp4)
+
+**[下载宣传片 · 8 秒 / 1080p MP4](https://github.com/dnvgognui69/danaojiyi/raw/refs/heads/main/twin-brain-graph.mp4)** · 概念动画，插件实际界面见下图。
+
 ![双脑星图 2.3.0：可调自转速度的 3D 星空与自动共鸣](./preview.png)
 
 *上图使用 1,280 篇虚构笔记演示 0.75× 自转。安装后会使用你自己的笔记和链接，不需要导入演示数据。*
