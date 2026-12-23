@@ -1,0 +1,9 @@
+{
+  "id": "twin-brain-graph",
+  "name": "双脑星图 · Twin Brain Graph",
+  "version": "2.0.0",
+  "minAppVersion": "1.8.0",
+  "description": "将当前库的 Markdown 笔记与已解析的内部链接呈现为双脑星图，支持星云、星座、经典视图，以及沿真实链接传播的脉冲。",
+  "author": "dnvgognui69",
+  "isDesktopOnly": true
+}
